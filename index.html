@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Jog down a sunlit pastel coastal village rail-trail in Sunny Stroll, a cozy mobile-first 3D endless runner."
+    />
+    <meta name="theme-color" content="#9BD5E8" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Sunny Stroll — Cozy 3D Endless Runner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2392C8B3' stroke='%235E3E23' stroke-width='4'/%3E%3Cg fill='%23FFFDF5'%3E%3Cellipse cx='32' cy='16' rx='6' ry='10'/%3E%3Cellipse cx='32' cy='48' rx='6' ry='10'/%3E%3Cellipse cx='16' cy='32' rx='10' ry='6'/%3E%3Cellipse cx='48' cy='32' rx='10' ry='6'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='9' fill='%23F5CA4B' stroke='%238D623C' stroke-width='2.5'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main id="app" class="game-shell">
+      <div id="game-viewport" class="game-viewport">
+        <canvas
+          id="game-canvas"
+          class="game-canvas"
+          aria-label="Sunny Stroll 3D endless runner canvas"
+        ></canvas>
+        <div id="ui-root" class="ui-root"></div>
+      </div>
+      <div
+        id="sr-announcer"
+        class="visually-hidden"
+        aria-live="polite"
+        aria-atomic="true"
+      ></div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
